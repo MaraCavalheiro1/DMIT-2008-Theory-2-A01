@@ -11,16 +11,15 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Mara",
+    "jobTitle": "DMIT Software Development student",
+    "worksFor": "Student at Nait",
+    "location": "Edmonton",
+    "countryCode": "CA",
+    "nationality": "Canadian",
+    "publisherName": "Mara Cavalheiro | Github Name: MaraCavalheiro1",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://github.com/MaraCavalheiro1"
     ]
   },
   "intro": {
