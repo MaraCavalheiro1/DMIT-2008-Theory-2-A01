@@ -32,12 +32,6 @@
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
         "url": "https://github.com/MaraCavalheiro1"
-      },
-      {
-       
-      },
-      {
-        
       }
     ],
     "supportLink": {
@@ -61,24 +55,18 @@
       "Blazor"
     ],
     "passion": "I enjoy travelling, trying new foods, going to concerts. I also enjoy relaxing activities such as coloring and reading.",
-    "approach": "I like to first read through the overall project, proceed to plan a solution and work with whochever tool I am asked to use."
+    "approach": "I like to first read through the overall project, proceed to plan a solution and work with whichever tool I am asked to use."
   },
   "contacts": {
     "title": "I'd love to be on your team!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@mcavaleiro2@nait.ca",
+    "email": "@mcavaleiro2@nait.ca",
     "location": "Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        
-      },
-      {
         "label": "Github",
         "url": "https://github.com/MaraCavalheiro1"
-      },
-      {
-      
       }
     ]
   },
@@ -90,7 +78,7 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently a student"
   },
   "sections": {
     "schoolAssignment": {
