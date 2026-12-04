@@ -2,10 +2,10 @@ import Card from "./Card";
 import Image from "next/image";
 
   function formatTemperature(temperatureC) {
-    if (tyoeof temperatureC !== "number") {
+    if (typeof temperatureC !== "number") {
         return "--";
     }
-    return `${Match.round(temperatureC)}℃`; 
+    return `${Math.round(temperatureC)}℃`; 
 }
 
 export default function WeatherCard({weather}) {
@@ -15,16 +15,16 @@ export default function WeatherCard({weather}) {
 
     return (
 
-<Card colSpan="md:col-span1" rowSpan="md:row-span-2" title="Current weather">
-<div className="flex h-full flex-col justify-bewteen-gap-4">
-<p className="text-xs test-neutral-400">
+<Card colSpan="md:col-span-1" rowSpan="md:row-span-2" title="Current weather">
+<div className="flex h-full flex-col justify-bewteen gap-4">
+<p className="text-xs text-neutral-400">
     {weather?.location || "Location unavailable"}
 </p>
-{hasWeater ? (
+{hasWeather ? (
  <div className="flex items-center gap-3">
     {weather.iconUrl ? (
 <Image
-alt={weather.descrition}
+alt={weather.description}
 className="h-16 w-16 object-contain"
 height={64}
 src={weather.iconUrl}
@@ -34,7 +34,7 @@ unoptimized
 ) : null}
 <div className="flex flex-col">
 <p className="text-3xl leading-none font-serif">
-    {fromatTemperature(weather.temperatureC)}
+    {formatTemperature(weather.temperatureC)}
 </p>
     <p className="text-sm font-light text-neutral-300">
         {weather.description}

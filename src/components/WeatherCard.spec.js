@@ -5,7 +5,7 @@ import WeatherCard from "./WeatherCard";
 
 vi.mock(".Card", () => ({
     default: ({title, children}) =>
-        createElement(
+         createElement(
             "section",
             null,
             title ? createElement("h2", null, title) : null,
@@ -17,7 +17,7 @@ vi.mock(".Card", () => ({
  it("renders current weather details", () => {
     const weather = {
         location: "Edmonton, CA",
-        temparatureC: 12.7,
+        temperatureC: 12.7,
         description: "Moderate Rain",
         iconUrl: "https://openweathermap.org/img/wn/10d@2x.png",
   };
@@ -25,9 +25,9 @@ vi.mock(".Card", () => ({
 expect(screen.getByRole("heading", {name: /current weather/i})
 ).toBeInTheDocument();
 expect(screen.getByText("Edmonton, CA")).toBeInTheDocument();
-expect(screen.getByText("13C")).toBeInTheDocument();
-expect(screen.getText("Moderate Rain")).toBeInTheDocument();
-expect(screen.getRole("img", {name: "Moderate Rain"})).toHaveAttrribute(
+expect(screen.getByText("13℃")).toBeInTheDocument();
+expect(screen.getByText("Moderate Rain")).toBeInTheDocument();
+expect(screen.getByRole("img", {name: "Moderate Rain"})).toHaveAttribute(
     "src",
     weather.iconUrl
 );

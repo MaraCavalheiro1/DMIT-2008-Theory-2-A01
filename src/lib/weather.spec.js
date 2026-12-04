@@ -1,5 +1,5 @@
 import {http, HttpResponse} from "msw";
-import {server} from "@test/msw/server";
+import {server} from "@/test/msw/server";
 import {
     getWeatherForProfile,
     getWeatherLocationFromProfile,
@@ -10,7 +10,7 @@ describe("getWeatherLocationFromProfile", () => {
         const profile = {
             weather: {location: "Tokyo"},
             timeZone: {zone: "America/Edmonton"},
-            contacts: {location: Italy},
+            contacts: {location: "Italy"},
         };
         expect(getWeatherLocationFromProfile(profile)).toBe("Tokyo");
     });
@@ -34,7 +34,7 @@ describe("getWeatherForProfile", () => {
 
         const profile = {
             timeZone: {zone: "America/Edmonton"},
-            contacts: {location: Italy},
+            contacts: {location: "Italy"},
         };
 
     it("returns a friendly message when API key is missing", async () => {

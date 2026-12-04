@@ -1,13 +1,13 @@
 import {createElement} from "react";
 import "@testing-library/jest-dom/vitest";
 import {afterAll, afterEach, beforeAll, vi} from "vitest";
-import {server} from "@test/msw/server";
+import {server} from "@/test/msw/server";
 
-BigInt.mock("next/image", () => ({
-    default: ({alt, src,unoptomized, ...props}) => {
-        const resolveSrc = typeof src=== "string" ? src : src?.src
+vi.mock("next/image", () => ({
+    default: ({alt, src,unoptimized, ...props}) => {
+        const resolvedSrc = typeof src=== "string" ? src : src?.src
 || "";
-return createElelment("img", {alt, src:resolvedSrc, ...props});
+return createElement("img", {alt, src:resolvedSrc, ...props});
   },
 }));
 
@@ -20,5 +20,5 @@ afterEach(() => {
 });
 
 afterAll(() => {
-    server.Close();
+    server.close();
 });

@@ -12,7 +12,7 @@ export function getWeatherLocationFromProfile(profile) {
    
     const timeZone = profile?.timeZone?.zone;
     if (timeZone && timeZone.includes("/")) {
-        const cityFromTimeZone = timeZone.split("/").pop().replace(/_/g, "");
+        const cityFromTimeZone = timeZone.split("/").pop().replace(/_/g, " ");
         if (cityFromTimeZone) {
             return cityFromTimeZone;
         }
@@ -22,11 +22,11 @@ export function getWeatherLocationFromProfile(profile) {
     return contactLocation || "Edmonton";
 }
 
-export function getWeatherLocationForProfile(profile, apiKey) {
+export async function getWeatherForProfile(profile, apiKey) {
     const location = getWeatherLocationFromProfile(profile);
     if (!apiKey) {
         return {location,
-        error: "Add your weather API key in local environment settings to show live weather.",
+        error: "Add your weather API key in local environment settings to show live weather",
     };
   }
 
@@ -45,15 +45,15 @@ export function getWeatherLocationForProfile(profile, apiKey) {
     const current = data?.weather?.[0] || {};
     const locationLabel = [data?.name, data?.sys?.country]
     .filter(Boolean)
-    .join(",");
+    .join(", ");
 
     return {
         location: locationLabel || location,
         temparatureC: data?.main?.temp ?? null,
         description: toTitleCase(current?.description || ""),
-        iconUrl: current?.iconUrl
+        iconURL: current?.icon
         ? `https://openweathermap.org/img/wn/${current.icon}@2x.png`
-        :null,
+        : null,
     };
    } catch {
     return {
