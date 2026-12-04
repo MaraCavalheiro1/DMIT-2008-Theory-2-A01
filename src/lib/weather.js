@@ -49,7 +49,7 @@ export async function getWeatherForProfile(profile, apiKey) {
 
     return {
         location: locationLabel || location,
-        temparatureC: data?.main?.temp ?? null,
+        temperatureC: data?.main?.temp ?? null,
         description: toTitleCase(current?.description || ""),
         iconURL: current?.icon
         ? `https://openweathermap.org/img/wn/${current.icon}@2x.png`
