@@ -5,7 +5,7 @@ function toTitleCase(value = "") {
 }
 
 export function getWeatherLocationFromProfile(profile) {
-    const customLocation = profile?.weather?location?.trim();
+    const customLocation = profile?.weather?.location?.trim();
     if (customLocation) {
         return customLocation;
     }
@@ -22,7 +22,7 @@ export function getWeatherLocationFromProfile(profile) {
     return contactLocation || "Edmonton";
 }
 
-export function getWeatherLocationFromProfile(profile, apiKey) {
+export function getWeatherLocationForProfile(profile, apiKey) {
     const location = getWeatherLocationFromProfile(profile);
     if (!apiKey) {
         return {location,

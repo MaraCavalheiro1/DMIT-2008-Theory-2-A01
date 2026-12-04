@@ -6,11 +6,21 @@ import ContactsCard from "../components/ContactsCard";
 import TimeZone from "../components/TimeZoneCard";
 import AboutMe from "../components/AboutMe";
 import Now from "../components/Now";
-import ContentPlaceholder from "../components/ContentPlaceholder";
+import WeatherCard from "../components/WeatherCard";
 import profileData from "@/data/profile.json";
+import { getWeatherLocationFromProfile } from "@/lib/weather";
 // import Globe from "../components/Globe";
 
-export default function Home() {
+export async function getServerSideProp() {
+
+const weather = await getWeatherLocationForProfile(
+profileData,
+process.env.OPENWEATHER_API_KEY
+);
+return {props: {weather}};
+}
+export default function Home({weather}) {
+
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return;
