@@ -1,8 +1,8 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
+> Student Name: Mara Cavalheiro Github Name: MaraCavalheiro1
 
-![Website Screenshot](./docs/images/screenshot.png)
+![Website Screenshot](./public/website.png)
 
 In this assignment, you will demonstrate your ability to
 
